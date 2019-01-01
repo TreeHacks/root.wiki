@@ -10,6 +10,8 @@ Sponsors can log in at [http://sponsors.treehacks.com](http://sponsors.treehacks
 
 ![image](https://user-images.githubusercontent.com/1689183/50561809-49ae2a00-0cdc-11e9-8a04-209c910fc007.png)
 
+(Technically they can also log in at the regular log in page at apply.treehacks.com, but using sponsors.treehacks.com makes the login page look nicer)
+
 They will be asked to change their password when they log in for the first time.
 
 They can view a list of admitted students who haven't opted out, and export resumes as a zip or a CSV file of the data. The data exported will be limited to what is shown on the page by the filters.
