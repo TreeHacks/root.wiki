@@ -3,6 +3,7 @@ Only admins have access to this functionality. Go to the "Bulk create users" tab
 
 ![image](https://user-images.githubusercontent.com/1689183/50576613-54071b80-0de3-11e9-8117-0fd3a1b2198b.png)
 
+*Note:* By default, temporary passwords will expire in 7 days if they are not used. To change the expiration time, go to the Cognito console to change this.
 
 # Sponsor login
 Sponsors can log in at [http://sponsors.treehacks.com](http://sponsors.treehacks.com):
