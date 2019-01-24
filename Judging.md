@@ -16,6 +16,22 @@ Make sure you create judges only using the "Bulk create users" functionality. If
 You can view judges on the judge table. You can also edit their verticals here. If a judge is assigned to a vertical(s), they will get hacks from that vertical to review.
 ![image](https://user-images.githubusercontent.com/1689183/51651115-91bd1700-1f3f-11e9-8f8f-a93a8e55ed34.png)
 
+## Setup before tournament
+Make sure you input which vertical maps to which grand prize over here: 
+https://github.com/TreeHacks/application-portal/blob/62c3b8413523046ea5fa9ef20c5179242215bc71/src/constants.ts#L39
+
+```js
+export const VERTICALS_TO_CATEGORIES = {
+  "health": "Health Grand Prize",
+  "safety": "Security Grand Prize",
+  "awareness": "Energy Grand Prize",
+  // Required for unit tests:
+  "test1": "test1",
+  "test2": "test2",
+  "test3": "test3"
+}
+```
+
 # Judges
 ## Login
 Login at https://root.treehacks.com
