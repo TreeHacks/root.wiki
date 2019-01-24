@@ -37,7 +37,7 @@ export const VERTICALS_TO_CATEGORIES = {
 Login at https://root.treehacks.com
 
 ## Review
-Judges can review. They can also skip a hack if they don't want to review it.
+Judges can review. They can also skip a hack if they don't want to review it. Once a hack has 3 reviews, it's no longer displayed in the queue or "number remaining".
 ![image](https://user-images.githubusercontent.com/1689183/51651465-d4cbba00-1f40-11e9-9114-4d91e7e344b4.png)
 
 ## TODO
