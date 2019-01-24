@@ -41,6 +41,6 @@ Judges can review. They can also skip a hack if they don't want to review it.
 ![image](https://user-images.githubusercontent.com/1689183/51651465-d4cbba00-1f40-11e9-9114-4d91e7e344b4.png)
 
 ## TODO
-* **TODO**: show stats such as # of applications reviewed on the judges page.
-* **TODO**: show stats such as average ranking on the hacks page.
-* **TODO**: allow judges to enter a custom table number on the review page
+* **TODO**: show stats such as # of applications reviewed on the judges table.
+* **TODO**: show stats such as average ranking on the hacks table.
+* **TODO**: allow judges to enter a custom table number on the judge review table.
