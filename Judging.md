@@ -34,7 +34,7 @@ export const VERTICALS_TO_CATEGORIES = {
 
 ## Export
 You can click "export as JSON" and the judges will export, ready to be fed into the judging Python scripts! Format is an array of items like this:
-```
+```json
 [
     {
         "_id": 2,
