@@ -32,6 +32,34 @@ export const VERTICALS_TO_CATEGORIES = {
 }
 ```
 
+## Export
+You can click "export as JSON" and the judges will export, ready to be fed into the judging Python scripts! Format is an array of items like this:
+```
+[
+    {
+        "_id": 2,
+        "categories": [
+            "1"
+        ],
+        "title": "title1",
+        "devpostUrl": "https://google.com",
+        "reviews": [
+            {
+                "reader": {
+                    "id": "abcdef-asdajsd-sadas-j76e2dd9",
+                    "email": "judge@treehacks.com"
+                },
+                "creativity": 1,
+                "technicalComplexity": 1,
+                "socialImpact": 3,
+                "comments": "asdasdad"
+            }
+        ],
+        "__v": 1
+    },
+]
+```
+
 # Judges
 ## Login
 Login at https://root.treehacks.com
